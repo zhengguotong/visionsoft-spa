@@ -1,0 +1,58 @@
+import React from 'react';
+import { Link } from 'react-router-dom';
+import { Menu, X, Github, Twitter, Linkedin } from 'lucide-react';
+
+const Layout = ({ children }) => {
+  const [isMenuOpen, setIsMenuOpen] = React.useState(false);
+
+  return (
+    <div className="app-container">
+      <header className="header">
+        <div className="container header-content">
+          <Link to="/" className="logo">
+            VisionSoft
+          </Link>
+          
+          <nav className={`nav ${isMenuOpen ? 'open' : ''}`}>
+            <Link to="/" className="nav-link" onClick={() => setIsMenuOpen(false)}>Home</Link>
+            <Link to="/tags/game" className="nav-link" onClick={() => setIsMenuOpen(false)}>Games</Link>
+            <Link to="/tags/tech" className="nav-link" onClick={() => setIsMenuOpen(false)}>Tech</Link>
+            <a href="https://www.visionsoft.com.au/" target="_blank" rel="noopener noreferrer" className="nav-link">Original Site</a>
+          </nav>
+
+          <button className="menu-toggle" onClick={() => setIsMenuOpen(!isMenuOpen)}>
+            {isMenuOpen ? <X /> : <Menu />}
+          </button>
+        </div>
+      </header>
+
+      <main className="main-content">
+        <div className="container">
+          {children}
+        </div>
+      </main>
+
+      <footer className="footer">
+        <div className="container footer-content">
+          <div className="footer-section">
+            <h3>VisionSoft</h3>
+            <p>Empowering the future with technology.</p>
+          </div>
+          <div className="footer-section">
+            <h3>Connect</h3>
+            <div className="social-links">
+              <a href="#"><Github size={20} /></a>
+              <a href="#"><Twitter size={20} /></a>
+              <a href="#"><Linkedin size={20} /></a>
+            </div>
+          </div>
+          <div className="footer-section">
+            <p>&copy; {new Date().getFullYear()} VisionSoft. All rights reserved.</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+  );
+};
+
+export default Layout;

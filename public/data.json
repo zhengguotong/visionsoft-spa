@@ -1,0 +1,26 @@
+{
+  "articles": [
+    {
+      "id": "1",
+      "slug": "vg-insights-black-myth-wukong",
+      "title": "VG Insights: Black Myth: Wukong tops $850 million in gross revenue on Steam",
+      "date": "September 05, 2024",
+      "author": "VisionSoft",
+      "content": "<p>Black Myth: Wukong has been a massive success...</p><p>It has topped $850 million in gross revenue on Steam.</p>",
+      "excerpt": "Black Myth: Wukong tops $850 million in gross revenue on Steam...",
+      "tags": ["Game", "Black Myth", "Wukong"],
+      "coverImage": "https://placehold.co/600x400"
+    },
+    {
+      "id": "2",
+      "slug": "another-article",
+      "title": "Another Great Article about Tech",
+      "date": "August 20, 2024",
+      "author": "VisionSoft",
+      "content": "<p>This is another article content.</p>",
+      "excerpt": "Short summary of another article...",
+      "tags": ["Tech", "Software"],
+      "coverImage": "https://placehold.co/600x400"
+    }
+  ]
+}
