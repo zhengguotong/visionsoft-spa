@@ -15,9 +15,9 @@ const Layout = ({ children }) => {
           
           <nav className={`nav ${isMenuOpen ? 'open' : ''}`}>
             <Link to="/" className="nav-link" onClick={() => setIsMenuOpen(false)}>Home</Link>
-            <Link to="/tags/game" className="nav-link" onClick={() => setIsMenuOpen(false)}>Games</Link>
-            <Link to="/tags/tech" className="nav-link" onClick={() => setIsMenuOpen(false)}>Tech</Link>
-            <a href="https://www.visionsoft.com.au/" target="_blank" rel="noopener noreferrer" className="nav-link">Original Site</a>
+            <Link to="/tags/ai" className="nav-link" onClick={() => setIsMenuOpen(false)}>AI</Link>
+            <Link to="/tags/architecture" className="nav-link" onClick={() => setIsMenuOpen(false)}>Architecture</Link>
+            <Link to="/tags/integration" className="nav-link" onClick={() => setIsMenuOpen(false)}>Integration</Link>
           </nav>
 
           <button className="menu-toggle" onClick={() => setIsMenuOpen(!isMenuOpen)}>
@@ -41,7 +41,7 @@ const Layout = ({ children }) => {
           <div className="footer-section">
             <h3>Connect</h3>
             <div className="social-links">
-              <a href="#"><Github size={20} /></a>
+              <a href="https://github.com/zhengguotong" target="_blank" rel="noopener noreferrer"><Github size={20} /></a>
               <a href="#"><Twitter size={20} /></a>
               <a href="#"><Linkedin size={20} /></a>
             </div>

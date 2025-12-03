@@ -23,7 +23,7 @@ const Home = () => {
     <div className="home-page">
       <section className="hero">
         <h1>Welcome to VisionSoft Blog</h1>
-        <p>Insights into technology, gaming, and the future.</p>
+        <p>Insights into technology, AI, and the future.</p>
       </section>
 
       <div className="articles-grid">
