@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+    <radialGradient id="glow-l" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 180) rotate(35) scale(420 280)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow-r" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(940 490) rotate(-25) scale(460 320)">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="card-grad" x1="160" y1="210" x2="470" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A8A" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.92" />
+    </linearGradient>
+    <linearGradient id="accent-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="50%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <linearGradient id="shield-grad" x1="560" y1="220" x2="660" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+    <linearGradient id="badge-grad" x1="820" y1="230" x2="1040" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0.85" />
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#94A3B8" stroke-opacity="0.07" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Background & Architectural Grid -->
+  <rect width="1200" height="675" fill="url(#bg)" />
+  <rect width="1200" height="675" fill="url(#grid)" />
+  <rect width="1200" height="675" fill="url(#glow-l)" />
+  <rect width="1200" height="675" fill="url(#glow-r)" />
+
+  <!-- Subtle Connection Pathways -->
+  <path d="M465 338 H535" stroke="url(#accent-line)" stroke-width="3" stroke-dasharray="8 6" />
+  <path d="M685 338 H755" stroke="url(#accent-line)" stroke-width="3" stroke-dasharray="8 6" />
+  <!-- Reconciliation Loop Arc -->
+  <path d="M900 458 C900 535, 320 535, 320 458" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="2" stroke-dasharray="6 6" fill="none" />
+  <circle cx="610" cy="516" r="5" fill="#22D3EE" />
+  <circle cx="535" cy="338" r="5" fill="#38BDF8" />
+  <circle cx="755" cy="338" r="5" fill="#22D3EE" />
+
+  <!-- Left Node: Hosted Checkout Payment Card -->
+  <g>
+    <rect x="145" y="218" width="320" height="240" rx="22" fill="url(#card-grad)" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5" />
+    <!-- Card Chip -->
+    <rect x="180" y="262" width="48" height="36" rx="7" fill="#38BDF8" fill-opacity="0.22" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.5" />
+    <line x1="180" y1="280" x2="228" y2="280" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.2" />
+    <line x1="204" y1="262" x2="204" y2="298" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.2" />
+    <!-- Contactless Waves -->
+    <path d="M412 268 C420 276, 420 288, 412 296" stroke="#22D3EE" stroke-width="2.2" stroke-linecap="round" opacity="0.6" />
+    <path d="M422 262 C434 274, 434 290, 422 302" stroke="#22D3EE" stroke-width="2.2" stroke-linecap="round" opacity="0.85" />
+    <!-- Masked Card Number Bars -->
+    <rect x="180" y="338" width="52" height="10" rx="5" fill="#E2E8F0" fill-opacity="0.8" />
+    <rect x="246" y="338" width="52" height="10" rx="5" fill="#94A3B8" fill-opacity="0.55" />
+    <rect x="312" y="338" width="52" height="10" rx="5" fill="#94A3B8" fill-opacity="0.55" />
+    <rect x="378" y="338" width="52" height="10" rx="5" fill="#38BDF8" fill-opacity="0.85" />
+    <!-- Footer Meta Bars -->
+    <rect x="180" y="388" width="110" height="8" rx="4" fill="#64748B" fill-opacity="0.65" />
+    <rect x="180" y="408" width="76" height="8" rx="4" fill="#475569" fill-opacity="0.65" />
+    <!-- Overlapping Circles (MPGS nod) -->
+    <circle cx="394" cy="404" r="18" fill="#2563EB" fill-opacity="0.85" />
+    <circle cx="416" cy="404" r="18" fill="#22D3EE" fill-opacity="0.78" />
+  </g>
+
+  <!-- Center Node: Secure Gateway Shield -->
+  <g>
+    <rect x="535" y="253" width="150" height="170" rx="28" fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1.5" />
+    <path d="M610 282 L652 299 V336 C652 367 634 391 610 400 C586 391 568 367 568 336 V299 L610 282 Z" fill="url(#shield-grad)" fill-opacity="0.18" stroke="url(#shield-grad)" stroke-width="2.5" />
+    <!-- Lock / Keyhole inside shield -->
+    <rect x="595" y="335" width="30" height="26" rx="6" fill="url(#shield-grad)" />
+    <path d="M601 335 V326 C601 320 605 316 610 316 C615 316 619 320 619 326 V335" stroke="#E0F2FE" stroke-width="3" stroke-linecap="round" />
+    <circle cx="610" cy="348" r="3" fill="#0F172A" />
+  </g>
+
+  <!-- Right Node: Authoritative Order Verification Panel -->
+  <g>
+    <rect x="755" y="218" width="300" height="240" rx="22" fill="url(#badge-grad)" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1.5" />
+    <!-- Verified Status Pill -->
+    <rect x="787" y="252" width="136" height="32" rx="16" fill="#10B981" fill-opacity="0.16" stroke="#10B981" stroke-opacity="0.5" stroke-width="1.2" />
+    <circle cx="807" cy="268" r="5" fill="#10B981" />
+    <rect x="822" y="264" width="82" height="8" rx="4" fill="#6EE7B7" />
+
+    <!-- Checkmark Circle -->
+    <circle cx="998" cy="268" r="22" fill="#2563EB" fill-opacity="0.22" stroke="#38BDF8" stroke-width="2" />
+    <path d="M988 268 L995 275 L1009 261" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- API Ledger Rows -->
+    <rect x="787" y="314" width="236" height="26" rx="8" fill="#1E293B" />
+    <rect x="801" y="323" width="64" height="8" rx="4" fill="#38BDF8" fill-opacity="0.75" />
+    <rect x="945" y="323" width="64" height="8" rx="4" fill="#10B981" fill-opacity="0.8" />
+
+    <rect x="787" y="352" width="236" height="26" rx="8" fill="#1E293B" />
+    <rect x="801" y="361" width="84" height="8" rx="4" fill="#94A3B8" fill-opacity="0.6" />
+    <rect x="935" y="361" width="74" height="8" rx="4" fill="#38BDF8" fill-opacity="0.65" />
+
+    <rect x="787" y="390" width="236" height="26" rx="8" fill="#1E293B" />
+    <rect x="801" y="399" width="72" height="8" rx="4" fill="#94A3B8" fill-opacity="0.6" />
+    <rect x="955" y="399" width="54" height="8" rx="4" fill="#22D3EE" fill-opacity="0.75" />
+  </g>
+</svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="ev-bg" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+    <radialGradient id="ev-glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 440) scale(420 260)">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="ev-glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(940 240) scale(440 280)">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="ev-arrow" x1="140" y1="360" x2="1060" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+    <pattern id="ev-grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#94A3B8" stroke-opacity="0.07" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#ev-bg)" />
+  <rect width="1200" height="675" fill="url(#ev-grid)" />
+  <rect width="1200" height="675" fill="url(#ev-glow1)" />
+  <rect width="1200" height="675" fill="url(#ev-glow2)" />
+
+  <!-- Top Pill -->
+  <rect x="415" y="84" width="370" height="38" rx="19" fill="#1E293B" fill-opacity="0.88" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.2" />
+  <text x="600" y="109" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="600" letter-spacing="1.8">THE 5 LAYERS OF AI ENGINEERING</text>
+
+  <!-- Ascending Progression Connectors -->
+  <path d="M230 430 L390 385 L550 340 L710 295 L895 250" stroke="url(#ev-arrow)" stroke-width="3" stroke-dasharray="8 6" fill="none" />
+
+  <!-- Step 1: Prompt -->
+  <g>
+    <rect x="95" y="380" width="175" height="122" rx="18" fill="#0F172A" fill-opacity="0.92" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="1.5" />
+    <text x="120" y="414" fill="#60A5FA" font-family="ui-monospace, monospace" font-size="13" font-weight="600">01 / PROMPT</text>
+    <text x="120" y="446" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700">Prompting</text>
+    <text x="120" y="476" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="13">Single-turn intent</text>
+  </g>
+
+  <!-- Step 2: Context -->
+  <g>
+    <rect x="305" y="335" width="175" height="122" rx="18" fill="#0F172A" fill-opacity="0.92" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5" />
+    <text x="330" y="369" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="13" font-weight="600">02 / CONTEXT</text>
+    <text x="330" y="401" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700">Context</text>
+    <text x="330" y="431" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="13">RAG, memory &amp; state</text>
+  </g>
+
+  <!-- Step 3: Harness -->
+  <g>
+    <rect x="515" y="290" width="175" height="122" rx="18" fill="#0F172A" fill-opacity="0.92" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.6" />
+    <text x="540" y="324" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="13" font-weight="600">03 / HARNESS</text>
+    <text x="540" y="356" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700">Harness</text>
+    <text x="540" y="386" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="13">Tools, MCP &amp; sandbox</text>
+  </g>
+
+  <!-- Step 4: Loop -->
+  <g>
+    <rect x="725" y="245" width="175" height="122" rx="18" fill="#0F172A" fill-opacity="0.92" stroke="#22D3EE" stroke-opacity="0.6" stroke-width="1.6" />
+    <text x="750" y="279" fill="#22D3EE" font-family="ui-monospace, monospace" font-size="13" font-weight="600">04 / LOOP</text>
+    <text x="750" y="311" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700">Agent Loops</text>
+    <text x="750" y="341" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="13">Act, verify &amp; retry</text>
+  </g>
+
+  <!-- Step 5: Graph -->
+  <g>
+    <rect x="935" y="200" width="175" height="122" rx="18" fill="#1E293B" fill-opacity="0.95" stroke="#22D3EE" stroke-opacity="0.85" stroke-width="2" />
+    <text x="960" y="234" fill="#22D3EE" font-family="ui-monospace, monospace" font-size="13" font-weight="600">05 / GRAPH</text>
+    <text x="960" y="266" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700">Graph Systems</text>
+    <text x="960" y="296" fill="#BAE6FD" font-family="system-ui, -apple-system, sans-serif" font-size="13">Multi-agent topologies</text>
+  </g>
+
+  <!-- Subtle Bottom Loop & Graph Motif -->
+  <circle cx="965" cy="450" r="14" fill="#0F172A" stroke="#38BDF8" stroke-width="2.2" />
+  <circle cx="1045" cy="415" r="14" fill="#0F172A" stroke="#22D3EE" stroke-width="2.2" />
+  <circle cx="1045" cy="485" r="14" fill="#0F172A" stroke="#3B82F6" stroke-width="2.2" />
+  <line x1="978" y1="444" x2="1032" y2="421" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="2" />
+  <line x1="978" y1="456" x2="1032" y2="479" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="2" />
+  <line x1="1045" y1="429" x2="1045" y2="471" stroke="#22D3EE" stroke-opacity="0.65" stroke-width="2" />
+</svg>
