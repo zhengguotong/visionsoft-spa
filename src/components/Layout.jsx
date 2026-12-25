@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Menu, X, Github, Twitter, Linkedin } from 'lucide-react';
+import logo from '../assets/logo.png';
 
 const Layout = ({ children }) => {
   const [isMenuOpen, setIsMenuOpen] = React.useState(false);
@@ -10,6 +11,7 @@ const Layout = ({ children }) => {
       <header className="header">
         <div className="container header-content">
           <Link to="/" className="logo">
+            <img src={logo} alt="VisionSoft" style={{ height: '32px', marginRight: '8px' }} />
             VisionSoft
           </Link>
           
