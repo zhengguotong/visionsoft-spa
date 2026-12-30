@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bs-bg" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+    <radialGradient id="bs-glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 220) scale(420 260)">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="bs-glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(930 450) scale(420 280)">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="bs-opt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+    <pattern id="bs-grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#94A3B8" stroke-opacity="0.07" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bs-bg)" />
+  <rect width="1200" height="675" fill="url(#bs-grid)" />
+  <rect width="1200" height="675" fill="url(#bs-glow1)" />
+  <rect width="1200" height="675" fill="url(#bs-glow2)" />
+
+  <!-- Top Header Pill -->
+  <rect x="375" y="62" width="450" height="38" rx="19" fill="#1E293B" fill-opacity="0.9" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1.2" />
+  <text x="600" y="87" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="600" letter-spacing="1.6">THE BIG SLEEP THEORY • AI STRATEGY</text>
+
+  <!-- Left Panel: 12-Month Simulation -->
+  <rect x="96" y="132" width="634" height="412" rx="22" fill="#0F172A" fill-opacity="0.92" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5" />
+  <text x="132" y="176" fill="#60A5FA" font-family="ui-monospace, monospace" font-size="13" font-weight="600" letter-spacing="1.1">12-MONTH PROJECT SIMULATION</text>
+  <text x="132" y="206" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700">When Sleeping Beats Starting Early</text>
+
+  <!-- Axis labels -->
+  <line x1="132" y1="482" x2="690" y2="482" stroke="#334155" stroke-width="1.5" />
+  <text x="132" y="506" fill="#64748B" font-family="ui-monospace, monospace" font-size="12">M0</text>
+  <text x="271" y="506" fill="#64748B" font-family="ui-monospace, monospace" font-size="12">M4</text>
+  <text x="411" y="506" fill="#64748B" font-family="ui-monospace, monospace" font-size="12">M8</text>
+  <text x="550" y="506" fill="#64748B" font-family="ui-monospace, monospace" font-size="12">M12</text>
+  <text x="652" y="506" fill="#64748B" font-family="ui-monospace, monospace" font-size="12">M14</text>
+
+  <!-- Track 1: Early Bird -->
+  <text x="132" y="254" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Early Bird (Start at M0)</text>
+  <text x="690" y="254" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="13">Done: M12.0</text>
+  <rect x="132" y="266" width="558" height="24" rx="8" fill="#1E293B" />
+  <rect x="132" y="266" width="428" height="24" rx="8" fill="#3B82F6" fill-opacity="0.75" />
+  <text x="346" y="282" text-anchor="middle" fill="#EFF6FF" font-family="ui-monospace, monospace" font-size="11" font-weight="600">12.0 MONTHS ACTIVE GRIND</text>
+
+  <!-- Track 2: Optimal Sleeper -->
+  <text x="132" y="336" fill="#22D3EE" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Optimal Sleeper (Wait 4.4m)</text>
+  <text x="690" y="336" text-anchor="end" fill="#22D3EE" font-family="ui-monospace, monospace" font-size="13" font-weight="700">Done: M7.9 ★</text>
+  <rect x="132" y="348" width="558" height="26" rx="8" fill="#1E293B" />
+  <!-- Sleep phase -->
+  <rect x="132" y="348" width="157" height="26" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.5" stroke-dasharray="5 4" stroke-width="1.4" />
+  <text x="210" y="365" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">SLEEP (4.4m)</text>
+  <!-- Fast build phase -->
+  <rect x="293" y="348" width="125" height="26" rx="8" fill="url(#bs-opt)" />
+  <text x="355" y="365" text-anchor="middle" fill="#020617" font-family="ui-monospace, monospace" font-size="11" font-weight="700">BUILD (3.5m)</text>
+
+  <!-- Track 3: Oversleeper -->
+  <text x="132" y="420" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Oversleeper (Wait 12m)</text>
+  <text x="690" y="420" text-anchor="end" fill="#64748B" font-family="ui-monospace, monospace" font-size="13">Done: M12.6</text>
+  <rect x="132" y="432" width="558" height="24" rx="8" fill="#1E293B" />
+  <rect x="132" y="432" width="428" height="24" rx="8" fill="#0F172A" stroke="#475569" stroke-dasharray="5 4" stroke-width="1.2" />
+  <text x="346" y="448" text-anchor="middle" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">OVERSLEPT (12.0m)</text>
+  <rect x="564" y="432" width="24" height="24" rx="6" fill="#64748B" />
+
+  <!-- Right Panel: Tied vs Portable Work -->
+  <rect x="760" y="132" width="344" height="194" rx="20" fill="#0F172A" fill-opacity="0.92" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="1.5" />
+  <text x="790" y="170" fill="#60A5FA" font-family="ui-monospace, monospace" font-size="12" font-weight="600">01 / WAIT &amp; DEFER</text>
+  <text x="790" y="202" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="21" font-weight="700">Tied Work</text>
+  <text x="790" y="234" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="14">Model-bound workarounds,</text>
+  <text x="790" y="256" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="14">brittle glue &amp; heavy tuning.</text>
+  <rect x="790" y="278" width="284" height="28" rx="8" fill="#1E293B" />
+  <text x="932" y="296" text-anchor="middle" fill="#60A5FA" font-family="ui-monospace, monospace" font-size="12" font-weight="600">SLEEP IF EFFORT &gt; ~7 MONTHS</text>
+
+  <rect x="760" y="350" width="344" height="194" rx="20" fill="#1E293B" fill-opacity="0.94" stroke="#22D3EE" stroke-opacity="0.7" stroke-width="1.8" />
+  <text x="790" y="388" fill="#22D3EE" font-family="ui-monospace, monospace" font-size="12" font-weight="600">02 / START IMMEDIATELY</text>
+  <text x="790" y="420" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="21" font-weight="700">Portable Work</text>
+  <text x="790" y="452" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="14">Specs, datasets, evals &amp;</text>
+  <text x="790" y="474" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="14">verified system architecture.</text>
+  <rect x="790" y="496" width="284" height="28" rx="8" fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.5" />
+  <text x="932" y="514" text-anchor="middle" fill="#22D3EE" font-family="ui-monospace, monospace" font-size="12" font-weight="600">COMPOUNDS ACROSS MODELS</text>
+
+  <!-- Bottom Bar -->
+  <rect x="215" y="576" width="770" height="44" rx="22" fill="#0F172A" fill-opacity="0.92" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.4" />
+  <text x="600" y="603" text-anchor="middle" fill="#BAE6FD" font-family="ui-monospace, monospace" font-size="14" font-weight="600" letter-spacing="1.1">AI CAPABILITY COST HALVES ~EVERY 2.5 MONTHS — KNOW WHEN TO WAKE UP</text>
+</svg>
